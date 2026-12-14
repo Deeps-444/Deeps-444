@@ -1,5 +1,5 @@
 <!-- ============ BANNER (replace assets/banner.svg with your own image) ============ -->
-<img width="100%" src="assets/banner.svg" alt="Banner" />
+<img width="100%" src="Banner.jpeg" alt="Banner" />
 
 <div align="center">
 
@@ -39,7 +39,7 @@ I like projects where backend design meets real problems: concurrent job process
 <td width="38%" align="center">
 
 <!-- replace assets/about.svg with your own image -->
-<img src="assets/about.svg" width="260" alt="About image" />
+<img src="About.jpeg" width="260" alt="About image" />
 
 </td>
 </tr>
