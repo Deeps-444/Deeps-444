@@ -21,19 +21,15 @@
 </div>
 
 <!-- ============ ABOUT ============ -->
-## 🚀 About Me
+## About Me :)
 
 <table>
 <tr>
 <td width="62%" valign="top">
 
-I'm a **Computer Science student** at Symbiosis Institute of Technology, Pune (B.Tech, 2023–2027, CGPA 8.38), focused on **backend engineering** and building reliable, scalable systems.
+I'm a **Computer Science student** at Symbiosis Institute of Technology, Pune (B.Tech, 2023–2027, CGPA 8.38), focused on **software engineering** and building reliable, scalable systems.
 
-During my internship at **Cipla Palliative Center**, I built a MERN application in a team of 4 that cut manual record keeping by about **60%**.
 
-I like projects where backend design meets real problems: concurrent job processing, REST APIs, and ML-driven decision support.
-
-**200+ DSA problems** solved · **Codeforces 804** · Published a review paper on neural networks in orbit optimization.
 
 </td>
 <td width="38%" align="center">
@@ -83,12 +79,7 @@ public class Deepti {
 <img src="https://img.shields.io/badge/Render-6B0733?style=for-the-badge&logo=render&logoColor=white" />
 
 <!-- ============ EXPERIENCE ============ -->
-## 💼 Experience
 
-**Software Engineer Intern** · Cipla Palliative Center, Pune · *Jul 2025 – Oct 2025*
-- Built and deployed a full-stack **MERN** app with a team of 4, cutting manual record keeping by ~**60%**
-- Developed REST APIs for patient records, medication schedules and task tracking
-- Tested, debugged and shipped on **Render** for daily use by center staff
 
 <!-- ============ PROJECTS ============ -->
 ## 📦 Featured Projects
@@ -121,18 +112,7 @@ public class Deepti {
 
 </div>
 
-## 🧩 Competitive Coding
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/Codeforces-804_rating-D97352?style=for-the-badge&logo=codeforces&logoColor=white" />
-<img src="https://img.shields.io/badge/DSA-200%2B_problems-6850AD?style=for-the-badge&logo=leetcode&logoColor=white" />
-
-<br/><br/>
-
-<img src="https://leetcard.jacoblin.cool/YOUR-LEETCODE?theme=dark&font=Fira%20Code&ext=heatmap" width="70%" />
-
-</div>
 
 ## 📈 Activity Graph
 
