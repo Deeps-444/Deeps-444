@@ -10,9 +10,9 @@
 <br/>
 
 <a href="https://github.com/Deeps-444"><img src="https://img.shields.io/badge/GITHUB-2D1036?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-6850AD?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/deepti-pal-5a98232ba/"><img src="https://img.shields.io/badge/LINKEDIN-6850AD?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:deepti.work.4002@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D97352?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://leetcode.com/u/YOUR-LEETCODE"><img src="https://img.shields.io/badge/LEETCODE-6B0733?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
+<a href="https://leetcode.com/u/deeptipal444/"><img src="https://img.shields.io/badge/LEETCODE-6B0733?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
 
 <br/>
 
@@ -91,7 +91,6 @@ public class Deepti {
 | 📊 **[Capital Budgeting Decision Support System](https://github.com/Deeps-444/Capital_Budgeting)** | Forecasts cash flows with an LSTM (R² 0.8584) and compares risk using NPV, Monte Carlo and a Bayesian Belief Network | `Spring Boot` `React` `FastAPI` `MySQL` |
 | 🤖 **AIOps: AI Operations Assistant** | AI agents that split operational investigations into ordered, repeatable tasks | `Python` `LangChain` `LangGraph` |
 | 📝 **AI Plagiarism Checker** | Flags possibly copied content so reviewers can focus on suspicious sections | `Python` `AI/ML` |
-| 💊 **[Cipla Medication Scheduler](https://github.com/Deeps-444/Cipla_MedicationScheduler)** | Digitised daily workflows for palliative care staff | `MERN` |
 
 <div align="center">
 
@@ -122,8 +121,4 @@ public class Deepti {
 
 <img width="100%" src="https://raw.githubusercontent.com/Deeps-444/Deeps-444/output/github-contribution-grid-snake-dark.svg" />
 
-## 🏆 Trophies
 
-<img src="https://github-profile-trophy.vercel.app/?username=Deeps-444&theme=dracula&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" />
-
-<img width="100%" height="8" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6B0733,6850AD,D97352&height=8" />
